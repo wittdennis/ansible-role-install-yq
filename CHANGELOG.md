@@ -2,6 +2,25 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [1.0.22](https://github.com/wittdennis/ansible-role-install-yq/compare/64328b26fdcb3c47b33e026994c0f8695cab6abd..1.0.22) - 2026-12-14
+#### Bug Fixes
+- (**deps**) update dependency mikefarah/yq to v4.55.1 - ([0b9e292](https://github.com/wittdennis/ansible-role-install-yq/commit/0b9e2927395df2c5b4f9ace9740b192caa0e3aa4)) - wittdennis-renovate[bot]
+#### Continuous Integration
+- (**deps**) update wittdennis/pipelines action to v2.0.82 - ([8531545](https://github.com/wittdennis/ansible-role-install-yq/commit/853154542b9e557097dcac7e12f75f38e1788c8e)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.81 - ([e897d8d](https://github.com/wittdennis/ansible-role-install-yq/commit/e897d8d088be55aff91e5e3df6051ca5bcd14922)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.80 - ([be52a25](https://github.com/wittdennis/ansible-role-install-yq/commit/be52a251223d9313a10fef73189ae8b06fe58003)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.79 - ([ba42826](https://github.com/wittdennis/ansible-role-install-yq/commit/ba42826ae1e37ed193cc6f7dc1dd9685ca177405)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.78 - ([29b10d1](https://github.com/wittdennis/ansible-role-install-yq/commit/29b10d1dbaf4a52e34b0f25e58c31071d2e59728)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.77 - ([495f4e8](https://github.com/wittdennis/ansible-role-install-yq/commit/495f4e8d567493915c3450d5249cb60cb82b9dd3)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.76 - ([a1d5ce6](https://github.com/wittdennis/ansible-role-install-yq/commit/a1d5ce6b1107bece9d419e438435947f81b388ee)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.75 - ([bd194ba](https://github.com/wittdennis/ansible-role-install-yq/commit/bd194ba05e939a51d98410ed70eef95b6df04893)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.74 - ([f4db7a9](https://github.com/wittdennis/ansible-role-install-yq/commit/f4db7a9790dd8a080c300e27fe60394a01c70783)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.73 - ([8020c3b](https://github.com/wittdennis/ansible-role-install-yq/commit/8020c3b4309f4802dc120922330af9cc1d706ac8)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.72 - ([fc06cf5](https://github.com/wittdennis/ansible-role-install-yq/commit/fc06cf55eebe7bf0a0cda88af56490f93668b3fc)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.71 - ([64328b2](https://github.com/wittdennis/ansible-role-install-yq/commit/64328b26fdcb3c47b33e026994c0f8695cab6abd)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [1.0.21](https://github.com/wittdennis/ansible-role-install-yq/compare/f6f87321a0bf324db73b2309eda6020af5d03223..1.0.21) - 2026-11-09
 #### Bug Fixes
 - (**deps**) update dependency mikefarah/yq to v4.54.3 - ([3f0da16](https://github.com/wittdennis/ansible-role-install-yq/commit/3f0da1623ecb5b8e26533812d4f55c2319b44a3c)) - wittdennis-renovate[bot]
