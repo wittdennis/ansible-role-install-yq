@@ -1,2 +1,2 @@
 ---
-install_yq_arch: "{{ 'arm64' if ansible_architecture == 'aarch64' else 'amd64' }}"
+install_yq_arch: "{{ 'arm64' if ansible_facts['architecture'] == 'aarch64' else 'amd64' }}"
