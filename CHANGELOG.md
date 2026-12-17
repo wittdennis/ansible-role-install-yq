@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [1.0.23](https://github.com/wittdennis/ansible-role-install-yq/compare/32a1313037fe781f5578b3ef699d3ab8603158b0..1.0.23) - 2026-12-17
+#### Bug Fixes
+- use ansible_facts instead of injected fact vars - ([32a1313](https://github.com/wittdennis/ansible-role-install-yq/commit/32a1313037fe781f5578b3ef699d3ab8603158b0)) - hermes-bot
+
+- - -
+
 ## [1.0.22](https://github.com/wittdennis/ansible-role-install-yq/compare/64328b26fdcb3c47b33e026994c0f8695cab6abd..1.0.22) - 2026-12-14
 #### Bug Fixes
 - (**deps**) update dependency mikefarah/yq to v4.55.1 - ([0b9e292](https://github.com/wittdennis/ansible-role-install-yq/commit/0b9e2927395df2c5b4f9ace9740b192caa0e3aa4)) - wittdennis-renovate[bot]
